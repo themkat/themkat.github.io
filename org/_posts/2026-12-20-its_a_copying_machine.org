@@ -1,0 +1,35 @@
+#+OPTIONS: toc:nil num:nil
+#+STARTUP: showall indent
+#+STARTUP: hidestars
+#+OPTIONS: ^:{}
+#+BEGIN_EXPORT html
+---
+layout: blogpost
+title: "It's a f**king copying machine, nothing more!"
+tags: ramblings
+related_tags_count: 1
+---
+#+END_EXPORT
+
+Do you know what I find completely bonkers? That a copying machine with probability weights has become a defining technology these days. There is talks of the entire world changing in a few years, and that we have to change our ways of living and work. Because we can now copy paste faster...?
+
+
+I know I'm simplifying it a lot, but this is in essence all that generative Artificial Intelligence (genAI) is! Because people did smart things in the past, you can super quickly copy their work and pretend you actually did something. Thanks to the past uncredited efforts of amazing artists, coders, thinkers, and off course also the leeches at genAI companies, you can now cosplay as a creative visionary. In the last year, many communities I used to cherish has become infested by this "technology". It seems to be a perfect match for the dredges that never bothered to learn any skills whatsoever.
+
+
+
+(NOTE: There is a very small number of people who use genAI to learn. This requires discipline to actually work, but it can probably be done. This is using it more as a fancy search engine. These people are obviously not the topic of this rambling blogpost. The ramblings are mostly about the devaluation of art, creative works, humanities, and engineering.)
+
+
+
+Forgive me for the boring list, it was the best way of quickly covering many key points. Tons of headings could have worked, but I am tired now and should probably sleep instead. Anyway:
+- "It's just a tool!". For the love of everything sacred, please shut the fuck up. A tool is something that helps us do work, not do the work for us. genAI is more akin to outsourcing the work to someone else. Someone was clever in the past, so you use their work. Nothing more, nothing less. genAI is not comparable to Photoshop, synthezisers or any other pathetic excuse you try to come up with.
+- "genAI empowers me!". No, it does not. You might think getting that poster, website, app or whatever the hell else is a good thing. It is actually not. What would you have done in the past? You would have either learned the skills yourselves, or talked to someone else who either learned or used their skills. Everybody got self-actualization and everybody wins. Who wins in the current scenario? Do you? No. In the short term, it might look like you do. Look a little further into the future. You are dependent on a big company or expensive hardware just to do the basic functioning of your business. When everything gets more expensive, will you still "thrive"? Or will your business go to shit? Think then about the other scenario of you developing your own skills instead.
+- If people just use genAI for everything, how will they (and we) develop? How will anything get better? Take software developers as an example. The field already had a problem of many developers having no real clue to what they were doing. Do you imagine that changing with the constant generation of code? Will the understanding of how to create good computer programs come from just prompting things into existence? Most innovation comes from feeling the "pain-points", just look at why many new programming languages were created. If we just regurgitate the same ideas over and over, how will anything new ever be created? Are we not going to develop new skills and talents just because people have already been clever in the past? Isn't that sad? That many new programmers won't ever have a chance to properly develop real skill. I find that heartbreaking. (yes, I know we have recreational coding communities. Those can be used to develop real skill. I really hope we can keep some of them if this madness continues...)
+
+
+No, I do not hate machine learning or some of the technology in general. Many aspects of it is interesting, and I did experiment with making primitive neural networks many years ago. Purpose built machine learning models can be interesting. What I hate is the selling of genAI as a be-all-end-all way of life. The way it is used now, it is parasitic cancer. Hopefully we can look back at this bullshit as an embarrasing time of history in a few years.
+
+
+
+After hearing yet another moron scream about "the world will be completely different in a year!" for the 1000000th time, I'm so fucking sick of it. That is the reason that this blogpost was made. Sorry to the readers who actually wanted to read something technical. Hopefully I can motivate myself to write more in the future.
