@@ -18,7 +18,7 @@ I know I'm simplifying it a lot, but this is in essence all that generative Arti
 
 
 
-(NOTE: There is a very small number of people who use genAI to learn. This requires discipline to actually work, but it can probably be done. This is using it more as a fancy search engine. These people are obviously not the topic of this rambling blogpost. The ramblings are mostly about the devaluation of art, creative works, humanities, and engineering.)
+(NOTE: There is a very small number of people who use genAI to learn. This requires discipline to actually work, but it can probably be done. Using it more as a fancy search engine that is. These people are obviously not the topic of this rambling blogpost. The ramblings are mostly about the devaluation of art, creative works, humanities, and engineering.)
 
 
 
